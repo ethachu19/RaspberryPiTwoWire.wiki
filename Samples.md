@@ -1,3 +1,12 @@
+## Setting up
+In order to set up these files on a Raspberry Pi, enter the following commands
+```bash
+cd ~
+mkdir RaspberryPiTwoWire
+cd RaspberryPiTwoWire
+git clone https://github.com/ethachu19/RaspberryPiTwoWire.git
+```
+This gathers all the files from this repository into the folder. You should copy the Wire files out of this folder into other folders with the projects that use the library.
 ## Basic Information
 - All files will be done in a `while (true)` loop. Remember that Ctrl + C will end the program in the terminal.
 - Furthermore, each sensor will have an address of 0x08 and have a register of 0x42.
@@ -46,7 +55,7 @@ int main()
 }
 ```
 ## Arduino Examples
-Keep in mind that nearly every example you find online can be used with this library provided you do a couple of things.
+Keep in mind that nearly every Arduino example you find online can be migrated to the Raspberry Pi using this library provided you do a couple of things.
 1. Remove all Arduino libraries. <br>
 Nearly every library in Arduino uses header files like <Arduino.h> or <WProgram.h> in order to get some basic functions. This needs to be removed in order to use those files.
 2. Add the C++ libraries <br>
