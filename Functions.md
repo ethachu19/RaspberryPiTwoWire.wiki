@@ -17,7 +17,7 @@ None
 This writes a set of data to a buffer that will be sent to the device later.
 <br>
 #### Parameters
-char[] data - data to be sent
+char[] data - data to be sent<br>
 int length - length of the data
 #### Returns
 None
@@ -36,12 +36,12 @@ Ends transmission started by Wire.beginTransmission and Wire.write. It writes th
 #### Parameters
 None
 #### Returns
-int, which indicates the error, if any, of the transmission
-    0 - No error
-    1 - Data was too long to fit in the buffer
-    2 - Received NACK on transmit of address, failed to find device
-    3 - Received NACK on transmit of data, failed to write to device
-    4 - Other error such as failed to acquire bus
+int, which indicates the error, if any, of the transmission<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0 - No error<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 - Data was too long to fit in the buffer<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 - Received NACK on transmit of address, failed to find device<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 - Received NACK on transmit of data, failed to write to device<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4 - Other error such as failed to acquire bus
 
 ### int Wire.requestFrom(int addr, int length) (See [Wire.requestFrom(address, quantity)](https://www.arduino.cc/en/Reference/WireRequestFrom)
 Requests and reads in a specified number of bytes from I2C device
