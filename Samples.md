@@ -28,6 +28,7 @@ int main()
         Wire.write(0x42); //Write 0x42 to addr
         Wire.endTransmission(); //Writes out buffer to addr
     }
+    return 0;
 }
 ```
 
@@ -52,6 +53,7 @@ int main()
         ret = (ret << 8) | Wire.read(); //Creates int from 2 bytes (HB LB)
         printf("Data: %d", ret);
     }
+    return 0;
 }
 ```
 ## Arduino Examples
