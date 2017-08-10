@@ -2,9 +2,8 @@
 In order to set up these files on a Raspberry Pi, enter the following commands
 ```bash
 cd ~
-mkdir RaspberryPiTwoWire
-cd RaspberryPiTwoWire
 git clone https://github.com/ethachu19/RaspberryPiTwoWire.git
+cd RaspberryPiTwoWire
 ```
 This gathers all the files from this repository into the folder. You should copy the Wire files out of this folder into other folders with the projects that use the library.
 ## Basic Information
